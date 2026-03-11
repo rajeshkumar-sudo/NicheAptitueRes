@@ -80,8 +80,8 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({ onRegister }
                 type="text"
                 placeholder="Required"
                 className={cn(
-                  "w-full px-1 py-3 bg-transparent border-b border-black/10 focus:outline-none focus:border-black transition-all text-black placeholder:text-black/10 font-medium",
-                  errors.name && "border-rose-500 focus:border-rose-500"
+                  "w-full px-2 py-3 bg-transparent hover:bg-black/[0.02] border-b border-black/10 hover:border-black/40 focus:bg-transparent focus:outline-none focus:border-black transition-all text-black placeholder:text-black/10 font-medium",
+                  errors.name && "border-rose-500 hover:border-rose-500 focus:border-rose-500"
                 )}
                 value={formData.name}
                 onChange={(e) => {
@@ -104,8 +104,8 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({ onRegister }
                 type="text"
                 placeholder="Required"
                 className={cn(
-                  "w-full px-1 py-3 bg-transparent border-b border-black/10 focus:outline-none focus:border-black transition-all text-black placeholder:text-black/10 font-medium",
-                  errors.rollNumber && "border-rose-500 focus:border-rose-500"
+                  "w-full px-2 py-3 bg-transparent hover:bg-black/[0.02] border-b border-black/10 hover:border-black/40 focus:bg-transparent focus:outline-none focus:border-black transition-all text-black placeholder:text-black/10 font-medium",
+                  errors.rollNumber && "border-rose-500 hover:border-rose-500 focus:border-rose-500"
                 )}
                 value={formData.rollNumber}
                 onChange={(e) => {
@@ -125,8 +125,8 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({ onRegister }
                 type="email"
                 placeholder="Required"
                 className={cn(
-                  "w-full px-1 py-3 bg-transparent border-b border-black/10 focus:outline-none focus:border-black transition-all text-black placeholder:text-black/10 font-medium",
-                  errors.email && "border-rose-500 focus:border-rose-500"
+                  "w-full px-2 py-3 bg-transparent hover:bg-black/[0.02] border-b border-black/10 hover:border-black/40 focus:bg-transparent focus:outline-none focus:border-black transition-all text-black placeholder:text-black/10 font-medium",
+                  errors.email && "border-rose-500 hover:border-rose-500 focus:border-rose-500"
                 )}
                 value={formData.email}
                 onChange={(e) => {
@@ -147,8 +147,8 @@ export const RegistrationForm: React.FC<RegistrationFormProps> = ({ onRegister }
                 maxLength={10}
                 placeholder="Required"
                 className={cn(
-                  "w-full px-1 py-3 bg-transparent border-b border-black/10 focus:outline-none focus:border-black transition-all text-black placeholder:text-black/10 font-medium",
-                  errors.phone && "border-rose-500 focus:border-rose-500"
+                  "w-full px-2 py-3 bg-transparent hover:bg-black/[0.02] border-b border-black/10 hover:border-black/40 focus:bg-transparent focus:outline-none focus:border-black transition-all text-black placeholder:text-black/10 font-medium",
+                  errors.phone && "border-rose-500 hover:border-rose-500 focus:border-rose-500"
                 )}
                 value={formData.phone}
                 onChange={(e) => {
